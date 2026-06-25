@@ -1,0 +1,18 @@
+
+> propalyyoussef@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.4:3000
+✓ Ready in 553ms
+
+ GET / 200 in 817ms (next.js: 311ms, application-code: 505ms)
+ GET / 200 in 142ms (next.js: 7ms, application-code: 135ms)
+ GET / 200 in 234ms (next.js: 10ms, application-code: 224ms)
+ GET / 200 in 123ms (next.js: 5ms, application-code: 118ms)
+✓ Compiled in 170ms
+ GET / 200 in 253ms (next.js: 165ms, application-code: 88ms)
+✓ Compiled in 249ms
+
+C:\Users\Mohamed\AppData\Local\Temp\opencode\propalyyoussef>
